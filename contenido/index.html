@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrto de compras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Bienvenido a nuestro mercado</h1>
+ 
+    <button id="btnNuevo" onclick="console.log('Evento HTML inline (demo)')">
+        + Nuevo Producto
+    </button>
+ 
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+ 
+            <h2>Producto</h2>
+ 
+            <form id="form">
+                <input type="text" id="img" placeholder="URL de la foto del producto">
+                <input type="text" id="nombre" placeholder="Nombre" required>
+                <input type="text" id="descripcion" placeholder="Describa el Producto" required>
+                <input type="number" id="precio" placeholder="Ponga el precio del producto" required>
+                <br>
+                <button type="submit" id="decoracion">Guardar</button>
+                <button type="button" id="cerrar">Cancelar</button>
+            </form> 
+        </div>
+    </div>
+    <div id="lista">
+
+    </div>
+<script src="app.js"></script>
+</body>
+
+</html>
